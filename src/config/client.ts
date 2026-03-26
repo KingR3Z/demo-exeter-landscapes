@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "9",
 
   // Services
   services: [
@@ -79,9 +79,15 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Jo & David Robinson", rating: 5, text: "We have been really impressed by Exeter Landscapes. The knowledge and design ideas were invaluable to us and the build and planting went very smoothly. We now have a wonderful oasis of a garden. ", date: "7 months ago" },
+    { name: "Jack Sperry", rating: 5, text: "I had a very positive experience with Exeter Landscapes. Their services were within budget, and they completed the work quickly. I was impressed with their efficiency and quality. Would recommend them.  ", date: "2 years ago" },
+    { name: "Andy Barton", rating: 5, text: "Mark did a great job putting in decking for us. He was competitively priced and worked hard over the time he was with us. We’re very pleased with the result and would recommend.  ", date: "3 years ago" },
+    { name: "Nicola Dewis", rating: 5, text: "I would definitely recommend Exeter Landscapes. The work was carried out to a very high standard, on time and within budget. We are so happy with the completed work. 💯 recommend. …   Response from the owner 2 years agoHi Nicola  Thanks for your gr", date: "2 years ago" },
+    { name: "Louis Lowe", rating: 5, text: "Mark paved and put some beds in our garden and did a brilliant job. Highly recommended ", date: "2 years ago" },
+    { name: "Will Sperry", rating: 5, text: "Very impressed with the service and cost. Would definitely recommend. ", date: "2 years ago" },
+    { name: "James Dewis", rating: 5, text: "All round very good. Job done on time and budget.PositiveProfessionali…  ", date: "2 years ago" },
+    { name: "William Sperry", rating: 5, text: "PositiveResponsiveness, Punctuality, Quality, Professionalism, Value ", date: "2 years ago" },
+    { name: "Mellissa Reid", rating: 5, text: "PositiveResponsiveness, Punctuality, Quality, Professionalism, Value ", date: "2 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
